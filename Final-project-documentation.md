@@ -10,11 +10,13 @@
 ![Verplank Diagram](https://github.com/pytseng/idd_final/blob/master/Verplank.jpg?raw=true)
 
 ## Paper prototype
-
+![Paper Prototype](https://github.com/pytseng/idd_final/blob/master/IMG_3661.jpg?raw=true)
+[Demo](https://youtu.be/pMI32MpU2oc)
 
 ## State diagrams
 
 ## Project code
+[Github Repo](https://github.com/pytseng/idd_final)
 
 ## video
 
