@@ -46,9 +46,9 @@ The detection system is built in with adjusters to calibrate background noise an
 ![hat_front](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_front.jpg?raw=true)
 ![hat_side](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_side.jpg?raw=true)
 
-<p>[Sound reactive lighting test out](https://youtu.be/PTy7u-GGBC0)</p>
-<p>[Sound reactive hat demo](https://youtu.be/NMD_e0UjVvQ)</p>
-<p>[Scenario demo](https://youtu.be/OYzlWP6xA_Q)</p>
+* [Sound reactive lighting test out](https://youtu.be/PTy7u-GGBC0)
+* [Sound reactive hat demo](https://youtu.be/NMD_e0UjVvQ)
+* [Scenario demo](https://youtu.be/OYzlWP6xA_Q)
 
 The sound reactive hat is for everyone, at every age that triggers your music cells.
 ![Mor](https://github.com/pytseng/idd_final/blob/add_report_images/img/Mor.jpg?raw=true)
