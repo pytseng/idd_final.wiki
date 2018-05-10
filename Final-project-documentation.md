@@ -7,7 +7,7 @@
 <p>The way that the led-music interaction will be done is by listening to the surrounding sound using a microphone, using a series of if statements to identify whether or not the sound reaches a particular decibel threshold, and then executing the function within the threshold that it reaches. For example, if the song is very slow and quiet, the mask will exert a calm and soothing pattern and color of lights. If, however, the music is load and erratic, the mask will rapidly change colors and patterns.<p>
 
 ## Verplank diagram
-![Verplank Diagram](https://github.com/pytseng/idd_final/blob/master/Verplank.jpg?raw=true)
+![Verplank Diagram](https://github.com/pytseng/idd_final/blob/master/verpank.jpg)
 
 
 ## Paper prototype
