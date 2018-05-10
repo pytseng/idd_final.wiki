@@ -9,6 +9,7 @@
 ## Verplank diagram
 ![Verplank Diagram](https://github.com/pytseng/idd_final/blob/master/Verplank.jpg?raw=true)
 
+
 ## Paper prototype
 It begins with an embarrassing looking paper prototype
 ![paper01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_paper01.JPG?raw=true)
