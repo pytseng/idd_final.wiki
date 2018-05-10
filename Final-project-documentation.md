@@ -10,8 +10,28 @@
 ![Verplank Diagram](https://github.com/pytseng/idd_final/blob/master/Verplank.jpg?raw=true)
 
 ## Paper prototype
+It begins with an embarrassing looking paper prototype
+![paper01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_paper01.JPG?raw=true)
+
+After trimmed
 ![Paper Prototype](https://github.com/pytseng/idd_final/blob/master/IMG_3661.jpg?raw=true)
 [Demo](https://youtu.be/pMI32MpU2oc)
+
+Print mask 
+![mask01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto01.JPG)
+![mask02](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto02.JPG)
+![mask03](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto03.JPG)
+
+Red version
+![red01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto_red01.JPG)
+![red02](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto_red02.JPG)
+
+Add lighting
+![mask_proto_light_front](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto_light_front.JPG)
+![mask_proto_light_side](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto_light_side.JPG)
+
+
+
 
 ## State diagrams
 
