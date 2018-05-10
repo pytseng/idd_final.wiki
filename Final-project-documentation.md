@@ -18,6 +18,7 @@ After trimmed
 [Demo](https://youtu.be/pMI32MpU2oc)
 
 Print mask 
+(There might be rotation issue on the image due to Github's lack of rotation tag in upload)
 ![mask01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto01.JPG)
 ![mask02](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto02.JPG)
 ![mask03](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_proto03.JPG)
