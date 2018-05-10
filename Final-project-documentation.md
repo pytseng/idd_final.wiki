@@ -14,6 +14,7 @@
 It begins with an embarrassing looking paper prototype
 ![paper01](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_paper01.JPG?raw=true)
 
+
 After trimmed
 ![Paper Prototype](https://github.com/pytseng/idd_final/blob/add_report_images/img/mask_paper02.jpg?raw=true)
 [Demo](https://youtu.be/pMI32MpU2oc)
@@ -36,6 +37,7 @@ Add lighting
 
 
 ## State diagrams
+![State Diagram](https://github.com/pytseng/idd_final/blob/master/StateDiagram.png)
 
 ## Project code
 [Github Repo](https://github.com/pytseng/idd_final)
