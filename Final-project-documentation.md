@@ -38,5 +38,12 @@ Add lighting
 ## Project code
 [Github Repo](https://github.com/pytseng/idd_final)
 
-## video
-![aa](https://github.com/pytseng/idd_final/blob/master/mask_proto03.JPG?raw=true)
+## Final output & videos
+![hat_front](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_front.JPG)
+![hat_side](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_side.JPG)
+[Sound reactive lighting test out](https://youtu.be/PTy7u-GGBC0)
+[Sound reactive hat demo](https://youtu.be/NMD_e0UjVvQ)
+[Scenario demo](https://youtu.be/OYzlWP6xA_Q)
+
+The sound reactive hat is for everyone, at every age that triggers your music cells.
+![Mor](https://github.com/pytseng/idd_final/blob/add_report_images/img/Mor.JPG)
