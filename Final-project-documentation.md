@@ -39,7 +39,12 @@ Add lighting
 [Github Repo](https://github.com/pytseng/idd_final)
 
 ## Final output & videos
+Final output:
+A sound reactive hat with 3 modes of lighting patterns that brings you vibes from New York, Miami, and Ibiza.
+The detection system is built in with adjusters to calibrate background noise and circuit resistant fluctuation.
+
 ![hat_front](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_front.jpg?raw=true)
+![hat_side](https://github.com/pytseng/idd_final/blob/add_report_images/img/hat_side.jpg?raw=true)
 
 [Sound reactive lighting test out](https://youtu.be/PTy7u-GGBC0)
 [Sound reactive hat demo](https://youtu.be/NMD_e0UjVvQ)
