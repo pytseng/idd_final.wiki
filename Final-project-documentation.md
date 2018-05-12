@@ -1,3 +1,4 @@
+**Team member: Will Davis | Po Yen Tseng**
 ## The design point of view
 
 <p> Millions of people every year in the world go to concerts to listen to their favorite music and artists. The primary way of interacting with the music and artists is by singing along with their favorite songs and occasionally dancing, however, it is pretty limited to these two things. What if there was a way that we could increase the amount of interaction that a person has with the music and enhance their experience at the same time?<p> 
